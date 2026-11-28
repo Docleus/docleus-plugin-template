@@ -77,9 +77,7 @@ before 1.0 and may change in a minor version.
 Keep `engines.docleus` and the `@docleus/sdk` peer range in `package.json` in
 step. The maintainers' `scripts/compat` checks both for every plugin.
 
-Version `0.0.12` declares `>=0.0.1 <0.0.13` for both ranges, covering
-Docleus core and SDK `0.0.1`, `0.0.2`, `0.0.3`, `0.0.4`, `0.0.5`, `0.0.6`, `0.0.7`, `0.0.8`, `0.0.9`, `0.0.10` and `0.0.11`. Expand these ranges only after
-testing against the additional platform versions.
+Version `0.0.13` declares `>=0.0.1 <0.0.14` for the platform and SDK, covering core releases `0.0.1` through `0.0.13`. Use distribution `0.0.15` for the repaired first-title editing workflow.
 
 ## Trying it in an instance
 
