@@ -67,7 +67,7 @@ before 1.0 and may change in a minor version.
 | Field                  | Meaning                                                                                                                                       |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | `name`, `version`      | The package name and its exact version                                                                                                        |
-| `engines.docleus`      | The platform versions the plugin supports, as an npm-style range (`>=0.0.1 <0.0.13`). Outside it the plugin is refused at install and at boot |
+| `engines.docleus`      | The platform versions the plugin supports, as an npm-style range (`>=0.0.1 <0.0.15`). Outside it the plugin is refused at install and at boot |
 | `entries`              | `shared`, `server`, `editor` and `site` files in `dist/`; at least one                                                                        |
 | `requires`, `provides` | Services the plugin needs from other plugins, and core services it replaces (`docleus-plugin-blobs-s3` provides `blobs`)                      |
 | `syntax`               | Markdown syntax the plugin claims, such as `directive:acme.callout`                                                                           |
@@ -77,7 +77,7 @@ before 1.0 and may change in a minor version.
 Keep `engines.docleus` and the `@docleus/sdk` peer range in `package.json` in
 step. The maintainers' `scripts/compat` checks both for every plugin.
 
-Version `0.0.13` declares `>=0.0.1 <0.0.14` for the platform and SDK, covering core releases `0.0.1` through `0.0.13`. Use distribution `0.0.15` for the repaired first-title editing workflow.
+Version `0.0.14` declares matching `>=0.0.1 <0.0.15` platform and SDK ranges, covering core releases `0.0.1` through `0.0.14`. Distribution `0.0.16` delivers the complete repaired source set and container.
 
 ## Trying it in an instance
 
